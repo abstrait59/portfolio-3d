@@ -1,0 +1,100 @@
+/* ---- Réglages Généraux ---- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Fond gris clair */
+    color: #333; /* Texte sombre */
+}
+
+/* ---- Header (Titre) ---- */
+header {
+    background-color: #005A9C; /* Un bleu "technique" */
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* ---- Contenu Principal ---- */
+main {
+    max-width: 1200px;
+    margin: 40px auto; /* Centrer le contenu */
+    padding: 0 20px;
+}
+
+.a-propos {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* ---- La Galerie (le plus important) ---- */
+.galerie h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* Grille responsive */
+.grille-projets {
+    display: grid;
+    /* Crée des colonnes qui font 350px max, mais s'adaptent si l'écran est petit */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Espace entre les cartes */
+}
+
+/* ---- Carte de Projet Individuelle ---- */
+.projet {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden; /* Pour que l'image respecte les coins arrondis */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projet:hover {
+    transform: translateY(-5px); /* Léger effet au survol */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.projet img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* S'assure que l'image remplit l'espace sans se déformer */
+    display: block;
+}
+
+.projet-info {
+    padding: 20px;
+}
+
+.projet-info h3 {
+    margin-top: 0;
+    color: #005A9C;
+}
+
+.projet-info p {
+    line-height: 1.6;
+}
+
+/* ---- Footer (Bas de page) ---- */
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    background-color: #333;
+    color: #aaa;
+    font-size: 0.9rem;
+}
